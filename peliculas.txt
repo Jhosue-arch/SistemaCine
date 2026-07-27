@@ -1,0 +1,2 @@
+P001;Interestelar;Ciencia ficción;169;Un grupo de astronautas busca un nuevo hogar para la humanidad.
+P002;Coco;Animación;105;Un niño viaja al mundo de los muertos y descubre la historia de su familia.

@@ -1,0 +1,2 @@
+0102030405;Juan;Pérez;juan@gmail.com
+0923456789;María;López;maria@gmail.com
